@@ -34,11 +34,9 @@ Mom of two. Mass-producing code and humans with equal enthusiasm.
 
 | | Project | About |
 |---|---|---|
-| 🪟 | [**nadya-vitrazh**](https://github.com/ChuprinaDaria/nadya-vitrazh) | Interactive stained-glass installation - YOLO person detection + MediaPipe pose + state machine. [![HF Space - live test](https://img.shields.io/badge/🤗_HF_Space-live_test-yellow?style=flat-square)](https://huggingface.co/spaces/Dariachup/vitrazh-live) |
-| 🐭 | [**dormouse**](https://github.com/ChuprinaDaria/dormouse) | Ukrainian text optimizer for LLMs - 73% token savings, 150% quality. `pip install dormouse-ua` [![PyPI](https://img.shields.io/pypi/v/dormouse-ua?style=flat-square&color=blue)](https://pypi.org/project/dormouse-ua/) |
+| 🗺 | [**wawtech-2026-roadmap**](https://github.com/ChuprinaDaria/wawtech-2026-roadmap) | The whole picture: a free roadmap from Python backend to computer vision in defence tech. 142 free resources, 15 chapters, six home projects. EN / UA PDF, CC BY 4.0. [![Open the roadmap](https://img.shields.io/badge/roadmap-open-B4E33D?style=flat-square)](https://chuprinadaria.github.io/wawtech-2026-roadmap/) |
+| 🧪 | [**wawtech-2026-lab**](https://github.com/ChuprinaDaria/wawtech-2026-lab) | The six home projects from the roadmap, ready to run: code, data and libraries in one place. `uv sync`, then one command per project. |
 | 🔧 | [**Vibecode-Cleaner-Fartrun**](https://github.com/ChuprinaDaria/Vibecode-Cleaner-Fartrun) | Rust-powered code scanner with 29 MCP tools. Not another AI reviewing AI. [![Listed on mcpservers.org](https://img.shields.io/badge/mcpservers.org-listed-blue?style=flat-square)](https://mcpservers.org/servers/chuprinadaria/vibecode-cleaner-fartrun) |
-| 🪢 | [**knot-detector**](https://github.com/ChuprinaDaria/knot-detector) | Real-time knot-tying detection: MediaPipe HandLandmarker + heuristic. In-browser demo + Python prototype. |
-| 🗓 | [**mcp-ukrainian-calendar**](https://github.com/ChuprinaDaria/mcp-ukrainian-calendar) | MCP server for Ukrainian pagan calendar - holidays, deities, folk wisdom. [![Listed on mcpservers.org](https://img.shields.io/badge/mcpservers.org-listed-blue?style=flat-square)](https://mcpservers.org/servers/chuprinadaria/mcp-ukrainian-calendar) |
 
 ---
 
@@ -59,8 +57,7 @@ class Daria:
     kids      = 2
     coffee    = float("inf")
 
-    focus     = ["Defence Tech", "Computer Vision", "Model Fine-tuning",
-                 "Datasets & Evaluation", "AI Agents", "MCP Tools"]
+    focus     = ["Defence Tech", "Computer Vision"]
     learning  = ["edge export: ONNX -> Hailo", "MLOps"]
     passion   = ["Linux Kernel", "Raspberry Pi", "ESP32"]
     hero      = "Linus Torvalds"  # unironic
@@ -78,14 +75,10 @@ class Daria:
 ### `> currently`
 
 ```
-🛡  Defence tech: computer vision (details stay private)
-🎯 Fine-tuning detection and retrieval models (YOLO, SigLIP + ArcFace/SupCon)
-🔎 Visual product search: recall@1 57 -> 73 after fine-tuning
-🧪 Synthetic training data: Blender + domain randomization, mixed synth/real
-🗂  Dataset pipelines: harvesting, CLIP dedup, Grounding DINO pre-labeling, human review
-💎 Photo -> castable 3D jewelry: SAM 2, Depth Anything V2, photometric stereo, Blender
-🤖 AI agents and MCP tools in production
-🔌 Embedded: Raspberry Pi, ESP32, sensors
+Roses are red,
+Violets are blue,
+My model found eight pixels
+And one of them was you.
 ```
 
 ---
