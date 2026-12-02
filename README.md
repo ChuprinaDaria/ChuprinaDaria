@@ -2,13 +2,13 @@
 
 # Daria Chuprina
 
-**ML / Computer Vision Engineer. Obsessed with soldering and programming gadgets out of literal garbage. Building things that actually work.**
+**R&D Computer Vision Engineer in defence. Tiny object detection on edge, planned from camera physics, proven on the real device.**
 
-Based in Wrocław. I fine-tune vision models, build the datasets behind them, and ship AI tools for European B2B companies: GDPR-compliant, production-grade, no bullshit architectures.
+Based in Wrocław. I start from the optics, not from a model zoo: GSD, field of view, lens distortion, detection range and the compute budget get calculated before anyone writes code. Then come the data, the model and the tracker, measured on real flight footage and on the real device.
 
-Currently deep into **defence tech**, **computer vision**, **model fine-tuning**, **datasets & evaluation**, **AI agents**, **MCP tools** and **embedded systems** - because apparently building one thing at a time is not an option.
+Hard problems are the fun ones.
 
-Mom of two. Mass-producing code and humans with equal enthusiasm.
+Off the clock: soldering gadgets out of literal garbage. Mom of two, mass-producing code and humans with equal enthusiasm.
 
 <br>
 
@@ -53,7 +53,7 @@ Mom of two. Mass-producing code and humans with equal enthusiasm.
 ```python
 class Daria:
     location  = "Wrocław, PL"
-    role      = "ML / CV Engineer"
+    role      = "R&D CV Engineer"
     kids      = 2
     coffee    = float("inf")
 
@@ -79,6 +79,31 @@ Roses are red,
 Violets are blue,
 My model found eight pixels
 And one of them was you.
+```
+
+---
+
+### `> classified`
+
+```
+    .           *                 .              *          .
+         *              .                   .
+  .                  _.-''''''''-._                    *
+          .       .-'  o   o   o   '-.         .
+     *           (____________________)                  .
+                       \ : : : : /
+   .                    \ : : : /             *
+                         \ : : /                     .
+  ^   ^^   ^   ^^   ^     \: :/     ^   ^^   ^   ^^   ^
+ /|\ /||\ /|\ /||\ /|\     \:/     /|\ /||\ /|\ /||\ /|\
+ /|\ /||\ /|\ /||\ /|\      V      /|\ /||\ /|\ /||\ /|\
+
+            I   W A N T   T O   B E L I E V E
+
+  CASE FILE   DC-0008, eight pixels
+  STATUS      open
+  THE ANSWER  is out there. Usually in someone else's thesis.
+  PROCEDURE   read it, reproduce it, check that it holds on real data.
 ```
 
 ---
