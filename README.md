@@ -110,12 +110,6 @@ And one of them was you.
 
 <div align="center">
 
-*«Бо треба не всякою х\*йнею займатися, а жити інтєрєсно: читати книжки, бути шпіоном, дресирувати любіму обізьяну»*
-
-**- Лесь Подерев'янський**
-
-<br>
-
 [LinkedIn](https://www.linkedin.com/in/dchuprina/) · [GitHub](https://github.com/ChuprinaDaria) · [Threads](https://www.threads.com/@sonya_orehovaya) · [Reddit](https://www.reddit.com/user/Illustrious_Grass534/) · [Email](mailto:dchuprina@lazysoft.pl)
 
 </div>
